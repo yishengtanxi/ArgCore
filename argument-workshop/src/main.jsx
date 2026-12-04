@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import '../assets/style.css';
 import '../assets/data.js';
 import '../assets/workshop.js';
+import './lesson-identity.js';
 
 function App() {
   useEffect(() => {
